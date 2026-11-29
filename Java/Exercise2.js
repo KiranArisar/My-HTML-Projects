@@ -47,7 +47,6 @@ let unique = ids.filter((id, index) => {
 
 console.log("Unique IDs:", unique);
 
-
 unique.sort((a, b) => b - a);
 console.log("Descending Order:", unique);
 
@@ -69,7 +68,6 @@ Expected: highest jump = 300, every = true
 
 const sales = [100, 200, 150, 300, 50];
 
-
 let runningTotal = sales.reduce((acc, sale) => {
 
     let previous = acc.length > 0 ? acc[acc.length - 1] : 0;
@@ -81,8 +79,6 @@ let runningTotal = sales.reduce((acc, sale) => {
 }, []);
 
 console.log("Running Totals:", runningTotal);
-
-
 
 let jumps = [];
 
