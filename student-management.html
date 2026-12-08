@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="stylestudent.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <div class="form">
+            <h2>Add Student</h2>
+
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="number" id="roll" placeholder="Roll Number">
+            <input type="number" id="marks" placeholder="Marks (out of 100)">
+
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <input type="text" id="search" placeholder="Search student..."
+        oninput="searchStudent()">
+
+        <h2>Student Records</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No.</th>
+                    <th>Marks</th>
+                    <th>Percentage</th>
+                    <th>Grade</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList"></tbody>
+        </table>
+
+        <h3 id="totalStudents">Total Students: 0</h3>
+    </div>
+
+    <script src="student.js"></script>
+</body>
+</html>
